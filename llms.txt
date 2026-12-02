@@ -1,0 +1,29 @@
+# Reviralis Explained
+
+> Plain-English explainer about Reviralis Complete, a daily wellness supplement. Independent, affiliate-supported, not the official website and not a seller. Facts checked 2 December 2026.
+
+## Key facts
+- One capsule a day with water; 60 capsules per bottle.
+- No allergen list is published online.
+- Bought online from the brand's website.
+- Refunds: 60 days from delivery; buyer pays postage and shipping fees are deducted.
+- We couldn't find any clinical trial on this exact finished product.
+- Label lines (per serving): Bacopa monnieri, N-acetyl L-tyrosine, phosphatidylserine, vitamin B5, magnesium, choline, DHA (omega-3); Cinnamon bark extract, vitamin B6, niacin (B3), riboflavin (B2), thiamine (B1), folate, biotin, vitamin E, copper, manganese, calcium, potassium; Licorice root extract (glycyrrhizin), olive leaf powder (oleuropein), green tea leaf extract (EGCG), grape seed extract, grapefruit seed extract, vitamin C, vitamin D, vitamin A, zinc, selenium; Chromium, DMAE bitartrate, inositol, glutamic acid, iron, molybdenum, boron, vanadyl sulfate, bilberry fruit extract
+- Prices per order page: Two Bottles $79/bottle, total $158 (Small shipping fee ($9.95)), Six Bottles $49/bottle, total $294 (Free US delivery + 3 free ebooks), Three Bottles $69/bottle, total $207 (Free US delivery + 3 free ebooks)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://reviiralis.vercel.app/): overview and product information
+- [Benefits](https://reviiralis.vercel.app/#benefits)
+- [How It Works](https://reviiralis.vercel.app/#how-it-works)
+- [Ingredients](https://reviiralis.vercel.app/#ingredients)
+- [Pricing](https://reviiralis.vercel.app/#pricing)
+- [FAQ](https://reviiralis.vercel.app/#faqs)
+- [Sources](https://reviiralis.vercel.app/#sources): educational resources
+- [Privacy Policy](https://reviiralis.vercel.app/privacy-policy/)
+- [Terms of Use](https://reviiralis.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://reviiralis.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://reviiralis.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://reviiralis.vercel.app/shipping-policy/)
+- [Refund Policy](https://reviiralis.vercel.app/refund-policy/)
